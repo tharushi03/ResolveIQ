@@ -1,0 +1,32 @@
+# ResolveIQ / SmartTriage - Python 3.14
+#
+# Create the environment with:
+#   python -m venv D:\hf_cache\venvs\resolveiq
+#   D:\hf_cache\venvs\resolveiq\Scripts\python.exe -m pip install -r requirements.txt
+#
+# torch is pinned to the CPU build on purpose - see reports/PROJECT_PLAN.md
+# for the hardware constraint that drives that choice.
+
+# --- core data stack -------------------------------------------------------
+numpy>=2.0,<3
+pandas>=2.2
+scikit-learn>=1.5
+datasets>=3.0
+
+# --- retrieval / embeddings ------------------------------------------------
+sentence-transformers>=3.0
+
+# --- transformers (optional: the fine-tuned baseline) ---------------------
+# torch==2.15.0
+# transformers>=4.44
+# evaluate>=0.4
+
+# --- app ------------------------------------------------------------------
+streamlit>=1.40
+
+# --- evaluation ------------------------------------------------------------
+pytest>=8.0
+tabulate>=0.9
+matplotlib>=3.8
+seaborn>=0.13
+openpyxl>=3.1

@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Large generated artifacts
+# artifacts/results.json is committed on purpose - it holds the numbers used
+# in the report. Anything else generated locally should not be.
+artifacts/*.csv
+artifacts/error_analysis_*.json
+
+# Local model and dataset caches (the C: drive is nearly full, so these live on D:)
+hf_cache/
+resolveiq_data/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
